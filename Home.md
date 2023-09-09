@@ -64,4 +64,4 @@ We used 2d vector of chars for the storage of the region map and changed it to a
 
 ## Diagram
 
-[Sim_City_Flowchart.pdf](uploads/4c1c040f0f6062218e59fe03be115b5a/Sim_City_2_Flow_Chart.pdf)
+[Sim City 2 Flow Chart.pdf](https://github.com/zachwar2021/Population_Simulation_Extented/files/12566664/Sim.City.2.Flow.Chart.pdf)
